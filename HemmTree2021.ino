@@ -2086,7 +2086,7 @@ void fade() {
     mode3directionG *= -1;
   }
   if (random(0, 20) == 0) {
-    mode3directionG *= -1;
+    mode3directionB *= -1;
   }
 
   int changeRed = random(0, 5);
